@@ -14,7 +14,7 @@ A Snake game built with Python and Tkinter, featuring a custom pastel theme, sou
 
 - **Custom pastel theme** pink snake, golden food, light blue background
 - **Snake eyes** eyes move with the snake's head
-- **Sound effects** — beep on eating food, different sound on game over
+- **Sound effects** beep on eating food, different sound on game over
 - **Live score tracking** score updates in real time
 - **Restart functionality** start button reappears after game over
 - **Collision detection** walls and self-collision both end the game
