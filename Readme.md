@@ -7,7 +7,6 @@ A Snake game built with Python and Tkinter, featuring a custom pastel theme, sou
 ## 🎮 Demo
 
 ![Snake Game](screenshots/game.PNG)
-> *Add a screenshot of your game here*
 
 ---
 
