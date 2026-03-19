@@ -50,7 +50,7 @@ cd snake-game
 python snake.py
 ```
 
-> No external libraries needed — uses Python's built-in modules only!
+> No external libraries needed uses Python's built-in modules only!
 
 ---
 
